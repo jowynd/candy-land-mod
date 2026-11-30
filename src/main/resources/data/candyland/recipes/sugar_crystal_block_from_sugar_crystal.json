@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "item": "candyland:sugar_crystal"
+    }
+  },
+  "result": {
+    "item": "candyland:sugar_crystal_block"
+  }
+}

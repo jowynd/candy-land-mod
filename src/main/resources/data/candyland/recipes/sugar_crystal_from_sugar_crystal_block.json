@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "candyland:sugar_crystal_block"
+    }
+  ],
+  "result": {
+    "item": "candyland:sugar_crystal",
+    "count": 9
+  }
+}
